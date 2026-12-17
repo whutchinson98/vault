@@ -1,0 +1,10 @@
+- [ ] move notes to org mode
+	- [ ] sync org drive across all devices (maybe through forge hosting the org?)
+- [ ] learn emacs basics and get comfortable using it
+- [ ] learn mu4e
+- [ ] create email notification program that will run and give me a notification when i get a new email
+	- [ ] show widget in my noctalia bar?
+		- [ ] shows when i have unread
+		- [ ] right click to disable/enable notifications
+		- [ ] left click to open emacs mu4e?
+	- [ ] send email notification
